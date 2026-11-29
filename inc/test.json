@@ -1,5 +1,5 @@
 {
- "test_id": "inctest-v1",
+ "test_id": "inctest-v2",
  "title": "A short listening game.",
  "subtitle": "Headphones on, quiet room.",
  "instructions": [
@@ -15,9 +15,9 @@
  "mode": "fixed",
  "max_trials": 5,
  "practice_trials": 0,
- "reference_code": "cc5b83bd4",
+ "reference_code": "cc4bc35b9",
  "groups": [
   "g1"
  ],
- "built": "2026-11-24T17:31:07Z"
+ "built": "2026-11-29T21:06:25Z"
 }
